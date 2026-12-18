@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dress shopping</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+<body>
+    <nav>
+    <h1>my shop</h1>
+    <ul>
+       <li><a href="#home">Home</a></li>
+        <li><a href="#profile">Profile</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+    </nav> 
+    <div class="search">
+        <input
+        type="text"
+        id="searchInput"
+        placeholder="Enter your dress"
+        onkeyup="searchDress()"
+>
+    </div>
+    <div class="container">
+        <div class="dress">
+            <img src="image1.webp">
+            <h2>Maroon Traditional Dress</h2>
+            <p>A beautiful maroon dress with an attractive design.
+            Perfect for special occasions and traditional events.</p>
+            <h3>₹299</h3>
+            <button onclick="addToCart('Maroon Traditional Dress')">
+            Add to Cart
+            </button>
+
+        </div>
+
+        <div class="dress">
+            <img src="image.webp">
+            <h2>Black Top with Pink Skirt</h2>
+            <p>A stylish black top paired with a beautiful pink skirt.
+            Perfect for casual outings and everyday wear.</p>
+            <h3>₹199</h3>
+            <button onclick="addToCart('Black Top with Pink Skirt')">
+            Add to Cart
+            </button>
+            
+
+        </div>
+
+        <div class="dress" id="home">
+            <img src="image2.webp">
+            <h2>Red Floral Maxi Dress</h2>
+            <p>A lovely red floral dress with a beautiful pattern.
+            Perfect for parties and special occasions.</p>
+            <h3>₹499</h3>
+            <button onclick="addToCart('Red Floral Maxi Dress')">
+            Add to Cart
+            </button>
+        </div>
+        <h3>Cart: <span id="cartCount">0</span></h3>
+    </div>
+    <hr>
+
+<!-- PROFILE AND CONTACT SECTION -->
+
+<section class="profile-contact" id="profile">
+
+    <h1>My Profile & Contact</h1>
+
+    <div class="profile-contact-container">
+
+        <!-- PROFILE -->
+
+        <div class="profile-card">
+
+            <h2>My Profile</h2>
+
+            <div class="profile-image">
+                <img src="images/profile.jpg" alt="My Profile">
+            </div>
+
+            <h3>Your Name</h3>
+            <p>Welcome to My Shop!</p>
+
+            <p>I love fashion and exploring new styles.</p>
+
+        </div>
+
+        <!-- CONTACT -->
+
+        <div class="contact-card" id="contact">
+
+            <h2>Contact Us</h2>
+
+            <div class="contact-item">
+                <span>📧</span>
+                <div>
+                    <h3>Email</h3>
+                    <p>myshop@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <span>📞</span>
+                <div>
+                    <h3>Phone</h3>
+                    <p>9876543210</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <span>📍</span>
+                <div>
+                    <h3>Address</h3>
+                    <p>Tamil Nadu, India</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <span>💗</span>
+                <div>
+                    <h3>Thank You</h3>
+                    <p>Thank you for visiting our shop!</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    
+
+<hr>
+
+<!-- FEEDBACK SECTION -->
+
+<div class="feedback-section" id="feedback">
+
+    <h1>Share Your Feedback 💗</h1>
+    <p>We value your opinion. Help us improve!</p>
+
+    <div class="feedback-box">
+
+        <h2>Customer Feedback</h2>
+
+        <input type="text"
+               id="feedbackName"
+               placeholder="Enter Your Name">
+
+        <input type="email"
+               id="feedbackEmail"
+               placeholder="Enter Your Email">
+
+        <label>How was your shopping experience?</label>
+
+        <select id="feedbackRating">
+            <option value="">Select Rating</option>
+            <option value="Excellent">Excellent ⭐⭐⭐⭐⭐</option>
+            <option value="Very Good">Very Good ⭐⭐⭐⭐</option>
+            <option value="Good">Good ⭐⭐⭐</option>
+            <option value="Average">Average ⭐⭐</option>
+            <option value="Poor">Poor ⭐</option>
+        </select>
+
+        <label>Write Your Feedback</label>
+
+        <textarea id="feedbackMessage"
+                  placeholder="Share your experience..."></textarea>
+
+        <button onclick="submitFeedback()">
+            Submit Feedback
+        </button>
+
+    </div>
+</div>
+
+
+
+
+</body>
+</html>
+
+
+    
+    
